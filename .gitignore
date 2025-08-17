@@ -1,7 +1,7 @@
-# Ignore virtual environment
-myenv/
+# Python virtual environments
 venv/
-.env/
+env/
+myenv/
 
 # Python cache
 __pycache__/
@@ -9,12 +9,44 @@ __pycache__/
 *.pyo
 *.pyd
 
-# Data & models (optional)
+# OS/filesystem files
+.DS_Store
+Thumbs.db
+
+# Jupyter/IPython checkpoints (if any notebooks)
+.ipynb_checkpoints
+
+# Model artifacts and binaries
 *.h5
+*.hdf5
 *.pkl
-*.ckpt
-*.pt
-*.pth
+*.pk1
+*.pickle
 *.joblib
+*.dll
+*.so
+
+# TensorFlow checkpoints (if any)
+checkpoint
+*.ckpt
+*.meta
+
+# Application logs
+*.log
+
+# Streamlit config and cache
+.streamlit/
+
+# VSCode/IDE files
+.vscode/
+.idea/
+
+# Ignore tokenizer and model files if they're too large for GitHub
+tokenizer*.pkl
+model*.pk1
+
+# (Optional) Data
 data/
-models/
+*.csv
+*.tsv
+*.xlsx
